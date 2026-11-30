@@ -2,4 +2,4 @@
 
 Juan Carlos Martínez Guerra
 
-Programación
+Inglés
